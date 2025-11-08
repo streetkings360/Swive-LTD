@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swive Company Ltd & Design</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Courier New', monospace;
+    }
+
+    body {
+      background-color: #000;
+      color: #00ffff;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #111;
+      padding: 30px;
+      text-align: center;
+      border-bottom: 2px solid #00ffff;
+    }
+
+    header h1 {
+      font-size: 36px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background-color: #222;
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #00ffff;
+    }
+
+    nav a {
+      color: #00ffff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ff00ff;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #00ffff;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #00ffff;
+      padding-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      background-color: #111;
+      padding: 10px;
+      border-left: 4px solid #00ffff;
+    }
+
+    .gallery-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .gallery-item img {
+      width: 300px;
+      border: 2px solid #00ffff;
+      border-radius: 8px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      background-color: #000;
+      color: #00ffff;
+      border: 1px solid #00ffff;
+      border-radius: 4px;
+    }
+
+    .contact-form button {
+      background-color: #00ffff;
+      color: #000;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #ff00ff;
+      color: #fff;
+    }
+
+    .badges a {
+      display: inline-block;
+      margin: 10px 10px 0 0;
+      padding: 10px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .instagram {
+      background: #00ffff;
+      color: #000;
+    }
+
+    .whatsapp {
+      background: #25D366;
+      color: #fff;
+    }
+
+    .badges a:hover {
+      opacity: 0.8;
+    }
+
+    footer {
+      background-color: #111;
+      color: #00ffff;
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid #00ffff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Swive Company Ltd & Design</h1>
+    <p>Ubunifu wa kisasa kwa nguo za kike na kiume</p>
+  </header>
+
+  <nav>
+    <a href="#huduma">Huduma</a>
+    <a href="#bidhaa">Gallery</a>
+    <a href="#mawasiliano">Mawasiliano</a>
+  </nav>
+
+  <section id="huduma">
+    <h2>Huduma Zetu</h2>
+    <ul>
+      <li>🧥 Kutengeneza nguo za kike na kiume</li>
+      <li>🎨 Printing za rangi kwenye nguo</li>
+      <li>🪡 Embroidery ya ubora wa hali ya juu</li>
+      <li>✂️ Design za kisasa kwa kila mtindo</li>
+      <li>📦 Oda maalum kwa wateja binafsi na makampuni</li>
+    </ul>
+  </section>
+
+  <section id="bidhaa">
+    <h2>Catalogue ya Bidhaa</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://postimg.cc/Snj6VKgC/image" alt="Logo">
+      </div>
+      <div class="gallery-item">
+        <img src="https://postimg.cc/YLhrZTZR/image" alt="Logo">
+      </div>
+    </div>
+  </section>
+
+  <section id="mawasiliano">
+    <h2>Wasiliana Nasi</h2>
+    <div class="contact-form">
+      <form action="mailto:swlasteven@gmail.com" method="post" enctype="text/plain">
+        <label>Jina:</label>
+        <input type="text" name="jina" required>
+
+        <label>Barua pepe:</label>
+        <input type="email" name="email" required>
+
+        <label>Ujumbe:</label>
+        <textarea name="ujumbe" rows="5" required></textarea>
+
+        <button type="submit">Tuma Ujumbe</button>
+      </form>
+    </div>
+
+    <div style="margin-top: 30px;">
+      <p><strong>Anwani:</strong> Nyamwezi St na Mchikichi St, Dar es Salaam, Tanzania</p>
+      <p><strong>Email:</strong> <a href="mailto:swlasteven@gmail.com" style="color:#00ffff;">swlasteven@gmail.com</a></p>
+      <p><strong>Tovuti:</strong> <a href="https://shopsteve.com" target="_blank" style="color:#00ffff;">shopsteve.com</a></p>
+    </div>
+
+    <div class="badges" style="margin-top: 30px;">
+      <h3 style="color:#00ffff; margin-bottom: 15px;">Mitandao ya Kijamii</h3>
+      <a href="https://www.instagram.com/e_d_m_fashion001?igsh=MXZrdXk3M3psd2hwbw==" target="_blank" class="instagram">📸 Instagram</a>
+      <a href="https://wa.me/255622138083" target="_blank" class="whatsapp">📱 WhatsApp 1</a>
+      <a href="https://wa.me/255765880101" target="_blank" class="whatsapp">📱 WhatsApp 2</a>
+      <a href="https://wa.me/255789456321" target="_blank" class="whatsapp">📱 WhatsApp 3</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Steve Wear & Design. Haki zote zimehifadhiwa.</p>
+  </footer>
+
+</body>
+</html>
